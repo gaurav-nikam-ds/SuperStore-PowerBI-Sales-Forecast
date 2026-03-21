@@ -1,44 +1,103 @@
-# SuperStore Sales Dashboard & Forecasting (Power BI)
+# ⚡ SuperStore Sales Dashboard & Forecasting — Power BI + Python
 
-## 📌 Project Overview
-This project is a Power BI dashboard built using the SuperStore Sales dataset.
-It provides sales insights and a 20-day sales forecast using time-series analysis.
+> **Business Problem:** A retail chain needs to understand where sales come from, which categories are losing money, and what the next 20 days of revenue look like.
+
+[![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)](https://powerbi.microsoft.com)
+[![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://python.org)
+
+---
+
+## 🔍 Key Findings
+
+- **West region consistently leads in profit** — South region shows worst margins despite average sales volume, suggesting a pricing or discount problem specific to that region
+- **Tables sub-category is losing money** — despite appearing in sales reports, Tables show negative profit margins; the business is selling them at a loss
+- **Discounts above 20% consistently destroy margin** — strong negative correlation between discount level and profit beyond this threshold
+- **Strong Q4 seasonality** — sales spike every Q4; pre-stocking and campaigns should be planned in Q3
+
+---
+
+## 🎯 Project Overview
+
+Interactive Power BI dashboard + Python EDA notebook on the SuperStore retail dataset. Full picture from high-level KPIs to product-level profitability, plus a 20-day forward-looking sales forecast.
+
+---
 
 ## 📊 Dashboard Features
-- Total Sales, Profit, and Quantity KPIs
-- Sales analysis by Category and Sub-Category
-- Regional sales performance
-- Monthly sales trend analysis
-- 20-Day Sales Forecast using Power BI Forecasting (ETS)
 
-## 🔮 Sales Forecasting
-- Forecast period: 20 Days
-- Technique: Exponential Smoothing (Power BI Analytics Pane)
-- Confidence Interval: 95%
-- Date-based time series analysis
+| Section | What It Shows |
+|---------|--------------|
+| KPI Cards | Total Sales, Total Profit, Total Quantity |
+| Category Breakdown | Sales & profit by Category and Sub-Category |
+| Regional Performance | Sales across 4 US regions |
+| Monthly Trend | Seasonality patterns |
+| 20-Day Forecast | ETS forecasting with 95% confidence interval |
 
-## 🛠 Tools & Technologies
-- Power BI Desktop
-- SuperStore Dataset
-- Time Series Forecasting
+---
 
-## 📷 Dashboard Screenshots
+## 🔮 Forecasting Details
+
+| Parameter | Value |
+|-----------|-------|
+| Forecast Horizon | 20 days |
+| Method | Exponential Smoothing (ETS) |
+| Confidence Interval | 95% |
+| Tool | Power BI Analytics Pane |
+
+---
+
+## 📸 Dashboard Screenshots
+
 ### Sales Overview
 ![Dashboard](screenshots/dashboard_overview.png)
 
 ### 20-Day Sales Forecast
 ![Forecast](screenshots/sales_forecast_20_days.png)
 
-## 📁 Files in Repository
-- `SuperStore_Sales_Dashboard.pbix` – Power BI report file
-- `SuperStore_Dataset.csv` – Dataset used
-- `screenshots/` – Dashboard images
+---
 
 ## 🚀 How to Use
-1. Download the `.pbix` file
-2. Open in Power BI Desktop
-3. Refresh data if required
+
+**Power BI Dashboard:**
+1. Download `Sales Forecasting.pbix`
+2. Open in **Power BI Desktop** (free)
+3. All data embedded — no external connection needed
+
+**Python EDA Notebook:**
+```bash
+pip install -r requirements.txt
+jupyter notebook notebooks/superstore_eda.ipynb
+```
+
+---
+
+## 📂 Project Structure
+
+```
+SuperStore-PowerBI-Sales-Forecast/
+├── Sales Forecasting.pbix           # Power BI report
+├── SuperStore_Sales_Dataset.csv     # Source dataset
+├── notebooks/
+│   └── superstore_eda.ipynb         # Python EDA notebook
+├── screenshots/
+│   ├── dashboard_overview.png
+│   └── sales_forecast_20_days.png
+├── requirements.txt
+├── .gitignore
+└── README.md
+```
+
+---
+
+## 🛠 Tools Used
+
+- **Power BI Desktop** — Dashboard & forecasting
+- **DAX** — Custom measures for KPIs
+- **Python** — Pandas, Matplotlib, Seaborn for EDA
+- **Jupyter Notebook** — Analysis environment
+
+---
 
 ## 👤 Author
-Gaurav Nikam  
-MCA Student | Aspiring Data Analyst / Data Scientist
+
+**Gaurav Nikam** — Aspiring Data Analyst | MCA Student, Pune
+[LinkedIn](https://www.linkedin.com/in/gaurav-nikam-44842a345) · [GitHub](https://github.com/gauravnikam777-vision) · [Portfolio](https://gaurav-nikam-777.vercel.app)
