@@ -97,6 +97,18 @@ SuperStore-PowerBI-Sales-Forecast/
 
 ---
 
+## 🙋 My Contribution
+
+Individual project. What I did:
+
+- Cleaned and explored the SuperStore data in Python (`notebooks/superstore_eda.ipynb`) to find profit leaks by region, category and discount level
+- Designed the Power BI dashboard (KPI cards, category and regional views) and wrote the DAX measures
+- Built the 20-day sales forecast and documented the business findings
+
+## 🧰 Skills Demonstrated
+
+Power BI | DAX | Python | Pandas | EDA | Time-series forecasting | Data storytelling
+
 ## 👤 Author
 
 **Gaurav Nikam** — Aspiring Data Analyst | MCA Student, Pune
