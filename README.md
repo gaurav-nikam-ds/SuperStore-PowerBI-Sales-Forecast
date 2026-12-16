@@ -7,6 +7,15 @@
 
 ---
 
+## ⚡ At a Glance
+
+| | |
+|:--|:--|
+| **🙋 My role** | Solo build: Python EDA, Power BI dashboard with DAX measures, 20-day forecast and written findings |
+| **📈 Result** | Found a **loss-making sub-category (Tables)** and a **20% discount threshold** where margin collapses · **20-day sales forecast** |
+| **🛠️ Stack** | Power BI · DAX · Python · Pandas · Time-series forecasting |
+| **🔗 Live / Source** | Dashboard `.pbix` and screenshots in this repo |
+
 ## 🔍 Key Findings
 
 - **West region consistently leads in profit** — South region shows worst margins despite average sales volume, suggesting a pricing or discount problem specific to that region
