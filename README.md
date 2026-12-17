@@ -7,12 +7,24 @@
 
 ---
 
+## Management decision brief
+
+| Business decision | Evidence / proposed follow-up |
+|---|---|
+| Investigate margin leakage | Tables are loss-making in the analysed dataset; compare product costs, prices and discount levels before changing assortment. |
+| Improve discount decisions | Discounts above 20% correlate with weaker margins; test a pricing rule rather than treating the threshold as causal. |
+| Plan stock and staffing | Use the 20-day ETS forecast and its 95% interval as planning inputs; compare predictions with actual sales when available. |
+| Evaluate performance | Track sales, profit, margin by category/region and forecast error. |
+
+**Limitations:** Historical sample data and forecast intervals are not proof of future sales or a realized business uplift. Review the dashboard screenshots and open the PBIX in Power BI Desktop.
+
+
 ## ⚡ At a Glance
 
 | | |
 |:--|:--|
 | **🙋 My role** | Solo build: Python EDA, Power BI dashboard with DAX measures, 20-day forecast and written findings |
-| **📈 Result** | Found a **loss-making sub-category (Tables)** and a **20% discount threshold** where margin collapses · **20-day sales forecast** |
+| **📈 Result** | Found a **loss-making sub-category (Tables)** and a **20% discount threshold** associated with weaker profit margins · **20-day sales forecast** |
 | **🛠️ Stack** | Power BI · DAX · Python · Pandas · Time-series forecasting |
 | **🔗 Live / Source** | Dashboard `.pbix` and screenshots in this repo |
 
@@ -20,7 +32,7 @@
 
 - **West region consistently leads in profit** — South region shows worst margins despite average sales volume, suggesting a pricing or discount problem specific to that region
 - **Tables sub-category is losing money** — despite appearing in sales reports, Tables show negative profit margins; the business is selling them at a loss
-- **Discounts above 20% consistently destroy margin** — strong negative correlation between discount level and profit beyond this threshold
+- **Discounts above 20% are associated with weaker margin** — strong negative correlation between discount level and profit beyond this threshold
 - **Strong Q4 seasonality** — sales spike every Q4; pre-stocking and campaigns should be planned in Q3
 
 ---
@@ -120,5 +132,5 @@ Power BI | DAX | Python | Pandas | EDA | Time-series forecasting | Data storytel
 
 ## 👤 Author
 
-**Gaurav Nikam** — Aspiring Data Analyst | MCA Student, Pune
-[LinkedIn](https://www.linkedin.com/in/gaurav-nikam-44842a345) · [GitHub](https://github.com/gauravnikam777-vision) · [Portfolio](https://gaurav-nikam-777.vercel.app)
+**Gaurav Nikam** — Data Analyst | MCA Graduate (2026)
+[LinkedIn](https://www.linkedin.com/in/gaurav-nikam-ds) · [GitHub](https://github.com/gaurav-nikam-ds) · [Portfolio](https://gauravnikam.vercel.app)
